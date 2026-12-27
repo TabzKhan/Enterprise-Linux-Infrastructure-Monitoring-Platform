@@ -1,9 +1,9 @@
-# 🚀 CloudOps BuildLab
+# 🚀 Enterprise Linux Infrastructure & Monitoring Platform
 ### Building Real-World Linux Infrastructure | Cloud | DevOps
 
 **A Hands-on Infrastructure Engineering Portfolio**
 
-Welcome to **CloudOps BuildLab**, my practical engineering journey toward becoming a Cloud/DevOps Engineer.
+Welcome to **Enterprise Linux Infrastructure & Monitoring Platform**, my practical engineering journey toward becoming a Cloud/DevOps Engineer.
 
 This repository documents my hands-on experience designing, deploying, configuring, monitoring, securing and troubleshooting Linux-based infrastructure.
 
@@ -13,7 +13,7 @@ Rather than focusing only on theoretical concepts, I use virtual machines and re
 
 ## 📌 Project Overview
 
-CloudOps BuildLab is an integrated multi-server infrastructure lab that brings together Linux administration, networking, web services, application deployment, databases, load balancing, monitoring, alerting and automation.
+Enterprise Linux Infrastructure & Monitoring Platform is an integrated multi-server infrastructure lab that brings together Linux administration, networking, web services, application deployment, databases, load balancing, monitoring, alerting and automation.
 
 The objective is to develop practical skills in managing reliable, scalable and maintainable infrastructure.
 
@@ -189,34 +189,39 @@ Practical work included:
 *The timeline summarizes the practical progression; individual day folders contain the detailed documentation.*
 
 ---
-
 ## 📂 Repository Structure
 
 ```text
-CloudOps-BuildLab/
+Enterprise-Linux-Infrastructure-Monitoring/
 │
-├── Day-01/
-├── Day-02/
-├── Day-03/
-├── Day-04/
-├── Day-05/
-├── Day-06/
-├── Day-07/
-├── Day-08/
-├── Day-09/
-├── Day-10/
-├── Day-11/
-├── Day-12/
-├── Day-13/
+├── 01-Linux-Server-Setup/
+├── 02-Linux-Services-SSH/
+├── 03-Networking-Configuration/
+├── 04-Storage-Permissions-LVM/
+├── 05-Bash-Scripting-Automation/
+├── 06-Git-GitHub/
+├── 07-Linux-Practical-Assessment/
+├── 08-Backup-and-Recovery/
+├── 09-Infrastructure-Synchronization/
+├── 10-Web-Server-Configuration/
+├── 11-Flask-Application-Deployment/
+├── 12-Monitoring-and-Observability/
+├── 13-HAProxy-Load-Balancing/
+├── 14-Final-Integration-and-Validation/
+│
+├── Architecture/
+│   ├── Architecture-Diagram.drawio
+│   └── Architecture-Diagram.png
 │
 ├── Screenshots/
 │
-├── CloudOps-BuildLab-Troubleshooting-Log.md
+├── Troubleshooting/
+│   └── Troubleshooting-Log.md
 │
 └── README.md
 ```
 
-Each daily folder contains practical documentation, implementation details and selected screenshots demonstrating the work performed.
+Each folder contains practical documentation, implementation details, configuration files and selected screenshots demonstrating the work performed.
 
 ---
 
@@ -255,11 +260,11 @@ I believe in learning through implementation, troubleshooting and continuous imp
 
 ⭐ If you find this project interesting, feel free to explore the repository and follow my engineering journey.
 
-**CloudOps BuildLab — Learning by Building.**
+**Enterprise Linux Infrastructure & Monitoring Platform — Learning by Building.**
 
 ## Final Architecture
 
-The CloudOps-BuildLab project uses a multi-server architecture.
+The Enterprise Linux Infrastructure & Monitoring Platform project uses a multi-server architecture.
 
 ### Infrastructure
 - Linux-Server-01: Nginx, Apache, Flask, Gunicorn, MariaDB and monitoring stack.
@@ -270,6 +275,7 @@ The CloudOps-BuildLab project uses a multi-server architecture.
 Users → HAProxy → Backend Servers
 
 On Linux-Server-01:
+
 Nginx → Apache → Gunicorn → Flask → MariaDB
 
 ### Monitoring
@@ -278,4 +284,5 @@ Nginx → Apache → Gunicorn → Flask → MariaDB
 - Alertmanager – Alert management
 
 ### Architecture Diagram
-![CloudOps-BuildLab Architecture](C:\Users\khant\Documents\GitHub\CloudOps-BuildLab\Architechture\CloudOps-BuildLab-Architecture-Page-1.drawio.png)
+
+![Enterprise Linux Infrastructure & Monitoring Platform Architecture](C:\Users\khant\Documents\GitHub\CloudOps-BuildLab\Architechture\CloudOps-BuildLab-Architecture-Page-1.drawio.png)
